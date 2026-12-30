@@ -37,16 +37,16 @@
 
 ## Research Collections
 
-A curated collection of **137 papers, systems, and documented configurations**, organized into **five capability levels**.
+A curated collection of **138 papers, systems, and documented configurations**, organized into **five capability levels**.
 
 | Level | Collection | Scope | Entries |
 |---|---|---|---:|
 | **L0** | [☎️ Pre-LLM Voice Systems](./papers/L0.md) | Rule-based, statistical, and specialized pre-LLM spoken systems | **27** |
 | **L1** | [🎙️ Direct-Response Voice Models](./papers/L1.md) | LLM-era spoken interaction without demonstrated reasoning or tool use | **47** |
 | **L2** | [🧠 Reasoning Voice Models](./papers/L2.md) | Explicit, latent, incremental, and duplex speech reasoning | **17** |
-| **L3** | [🛠️ Tool-Using Voice Agents](./papers/L3.md) | Closed-loop retrieval, function calling, APIs, and environment actions | **43** |
+| **L3** | [🛠️ Tool-Using Voice Agents](./papers/L3.md) | Closed-loop retrieval, function calling, APIs, and environment actions | **44** |
 | **L4** | [🧭 Long-Horizon Voice Agents](./papers/L4.md) | Persistent goals, multi-step execution, checking, repair, and replanning | **3** |
-|  | **Total** |  | **137** |
+|  | **Total** |  | **138** |
 
 Each collection is grouped by publication year and links directly to the corresponding paper, official documentation, or project page.
 
